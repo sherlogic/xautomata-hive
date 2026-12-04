@@ -161,7 +161,7 @@ class Files(ApiManager):
 
     def files_download_direct(self, uuid: str, warm_start: bool = False,
         kwargs: dict = None, **params) -> list:
-        """Download User File
+        """Download User File Direct
 
         Args:
             uuid (str, required): uuid
